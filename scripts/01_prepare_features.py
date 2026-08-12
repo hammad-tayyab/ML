@@ -7,6 +7,8 @@ import numpy as np
 import pandas as pd
 
 from ml_utils import (
+import utils.transport
+import utils.session
     BOOLEAN_COLUMNS,
     CATEGORICAL_COLUMNS,
     MODEL_CATEGORICAL_FEATURES,
